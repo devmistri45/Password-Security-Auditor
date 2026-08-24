@@ -1,0 +1,147 @@
+
+=== Audit: entry 1 (1****6) ===
+Score:   10/100  [###---------------------------]
+Rating:  Very Weak
+Entropy: 19.9 bits
+Checks:
+  [FAIL] Length: Too short (6 characters). Use at least 12.
+  [FAIL] Character Variety: Missing: lowercase letters, uppercase letters, special characters.
+  [FAIL] Common Password: This is one of the most commonly used passwords in the world.
+  [PASS] Dictionary Words: No common dictionary words detected.
+  [FAIL] Patterns: Predictable pattern(s) found: sequential characters (e.g. 1234, abcd); keyboard walk pattern (e.g. qwerty, asdf).
+Suggestions:
+  - Too short (6 characters). Use at least 12.
+  - Missing: lowercase letters, uppercase letters, special characters.
+  - This is one of the most commonly used passwords in the world.
+  - Predictable pattern(s) found: sequential characters (e.g. 1234, abcd); keyboard walk pattern (e.g. qwerty, asdf).
+
+=== Audit: entry 2 (p******d) ===
+Score:   10/100  [###---------------------------]
+Rating:  Very Weak
+Entropy: 37.6 bits
+Checks:
+  [PASS] Length: Acceptable length (8), but 12+ is safer.
+  [FAIL] Character Variety: Missing: uppercase letters, numbers, special characters.
+  [FAIL] Common Password: This is one of the most commonly used passwords in the world.
+  [FAIL] Dictionary Words: Contains dictionary word(s): password.
+  [PASS] Patterns: No obvious predictable patterns detected.
+Suggestions:
+  - Missing: uppercase letters, numbers, special characters.
+  - This is one of the most commonly used passwords in the world.
+  - Contains dictionary word(s): password.
+
+=== Audit: entry 3 (q*******3) ===
+Score:   10/100  [###---------------------------]
+Rating:  Very Weak
+Entropy: 46.5 bits
+Checks:
+  [PASS] Length: Acceptable length (9), but 12+ is safer.
+  [FAIL] Character Variety: Missing: uppercase letters, special characters.
+  [FAIL] Common Password: This is one of the most commonly used passwords in the world.
+  [PASS] Dictionary Words: No common dictionary words detected.
+  [FAIL] Patterns: Predictable pattern(s) found: keyboard walk pattern (e.g. qwerty, asdf).
+Suggestions:
+  - Missing: uppercase letters, special characters.
+  - This is one of the most commonly used passwords in the world.
+  - Predictable pattern(s) found: keyboard walk pattern (e.g. qwerty, asdf).
+
+=== Audit: entry 4 (S********4) ===
+Score:   60/100  [##################------------]
+Rating:  Moderate
+Entropy: 59.5 bits
+Checks:
+  [PASS] Length: Acceptable length (10), but 12+ is safer.
+  [FAIL] Character Variety: Missing: special characters.
+  [PASS] Common Password: Not found in the common password list.
+  [FAIL] Dictionary Words: Contains dictionary word(s): summer.
+  [PASS] Patterns: No obvious predictable patterns detected.
+Suggestions:
+  - Missing: special characters.
+  - Contains dictionary word(s): summer.
+
+=== Audit: entry 5 (T*********3) ===
+Score:   96/100  [############################--]
+Rating:  Strong
+Entropy: 72.1 bits
+Checks:
+  [PASS] Length: Acceptable length (11), but 12+ is safer.
+  [PASS] Character Variety: Uses all four character types (upper, lower, digit, special).
+  [PASS] Common Password: Not found in the common password list.
+  [PASS] Dictionary Words: No common dictionary words detected.
+  [PASS] Patterns: No obvious predictable patterns detected.
+Suggestions:
+  - No major issues found. Consider a password manager for even stronger, unique credentials.
+
+=== Audit: entry 6 (P*******!) ===
+Score:   74/100  [######################--------]
+Rating:  Moderate
+Entropy: 59.0 bits
+Checks:
+  [PASS] Length: Acceptable length (9), but 12+ is safer.
+  [PASS] Character Variety: Uses all four character types (upper, lower, digit, special).
+  [PASS] Common Password: Not found in the common password list.
+  [FAIL] Dictionary Words: Contains dictionary word(s): password.
+  [PASS] Patterns: No obvious predictable patterns detected.
+Suggestions:
+  - Contains dictionary word(s): password.
+
+=== Audit: entry 7 (c***********************e) ===
+Score:   85/100  [#########################-----]
+Rating:  Strong
+Entropy: 117.5 bits
+Checks:
+  [PASS] Length: Good length (25 characters).
+  [FAIL] Character Variety: Missing: uppercase letters, numbers, special characters.
+  [PASS] Common Password: Not found in the common password list.
+  [PASS] Dictionary Words: No common dictionary words detected.
+  [PASS] Patterns: No obvious predictable patterns detected.
+Suggestions:
+  - Missing: uppercase letters, numbers, special characters.
+
+=== Audit: entry 8 (x**************z) ===
+Score:   100/100  [##############################]
+Rating:  Strong
+Entropy: 104.9 bits
+Checks:
+  [PASS] Length: Good length (16 characters).
+  [PASS] Character Variety: Uses all four character types (upper, lower, digit, special).
+  [PASS] Common Password: Not found in the common password list.
+  [PASS] Dictionary Words: No common dictionary words detected.
+  [PASS] Patterns: No obvious predictable patterns detected.
+Suggestions:
+  - No major issues found. Consider a password manager for even stronger, unique credentials.
+
+=== Audit: entry 9 (a******1) ===
+Score:   51/100  [###############---------------]
+Rating:  Weak
+Entropy: 41.4 bits
+Checks:
+  [PASS] Length: Acceptable length (8), but 12+ is safer.
+  [FAIL] Character Variety: Missing: uppercase letters, special characters.
+  [PASS] Common Password: Not found in the common password list.
+  [PASS] Dictionary Words: No common dictionary words detected.
+  [FAIL] Patterns: Predictable pattern(s) found: repeated characters (e.g. aaaa, 1111).
+Suggestions:
+  - Missing: uppercase letters, special characters.
+  - Predictable pattern(s) found: repeated characters (e.g. aaaa, 1111).
+
+=== Audit: entry 10 (M***********p) ===
+Score:   100/100  [##############################]
+Rating:  Strong
+Entropy: 85.2 bits
+Checks:
+  [PASS] Length: Good length (13 characters).
+  [PASS] Character Variety: Uses all four character types (upper, lower, digit, special).
+  [PASS] Common Password: Not found in the common password list.
+  [PASS] Dictionary Words: No common dictionary words detected.
+  [PASS] Patterns: No obvious predictable patterns detected.
+Suggestions:
+  - No major issues found. Consider a password manager for even stronger, unique credentials.
+
+=== Batch Summary ===
+Total passwords tested: 10
+Average score: 59.6/100
+  Very Weak: 3
+  Moderate: 2
+  Strong: 4
+  Weak: 1
